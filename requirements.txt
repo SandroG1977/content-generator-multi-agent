@@ -1,0 +1,7 @@
+langchain>=0.0.300
+openai
+python-dotenv
+
+# LangGraph: añade aquí la dependencia correcta si está en PyPI
+# o instala desde GitHub con una línea como:
+# git+https://github.com/<owner>/langgraph.git@main
